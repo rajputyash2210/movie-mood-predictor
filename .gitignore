@@ -1,0 +1,11 @@
+venv/
+.venv/
+.env
+__pycache__/
+*.pyc
+*.pyo
+data/tmdb_cache.json
+data/*.csv
+.DS_Store
+*.egg-info/
+dist/
