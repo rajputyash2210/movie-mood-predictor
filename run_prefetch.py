@@ -15,5 +15,5 @@ print("Loading movie dataset...")
 df = load_and_clean_movies()
 df, matrix, genre_cols = build_genre_matrix(df)
 
-print(f"Starting TMDB prefetch for top 300 movies...\n")
-bulk_prefetch(df, top_n=300)
+print(f"Starting TMDB prefetch for top 500 movies...\n")
+bulk_prefetch(df, top_n=500)

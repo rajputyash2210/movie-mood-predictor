@@ -113,7 +113,6 @@ for i, mood in enumerate(mood_names):
         if st.button(label, key=f"mood_{i}"):
             st.session_state.selected_mood = mood
 
-
 # ── Results ──────────────────────────────────────────────────
 if st.session_state.selected_mood:
     mood = st.session_state.selected_mood

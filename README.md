@@ -2,7 +2,7 @@
 
 > Pick how you feel. Get 5 movies matched to your mood right now.
 
-**Status:** In progress — Day 3/7 complete
+**Status:** In progress — Day 6/7 complete
 
 ## What it does
 - User selects 1 of 8 moods (Anxious, Bored, Sad, Hyped, Curious, Scared, Romantic, Nostalgic)
@@ -15,7 +15,7 @@
 - [x] Day 1 — Project setup, VS Code environment, packages
 - [x] Day 2 — Data processor, genre matrix, cosine similarity recommender
 - [x] Day 3 — TMDB API integration with local JSON cache (300 movies)
-- [ ] Day 4 — Streamlit app UI
+- [x] Day 4 — Streamlit app UI
 - [ ] Day 5 — Polish, filters, deploy
 
 ## Tech stack
